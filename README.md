@@ -1,4 +1,4 @@
-# apisonic
+# mvvm flutter project
 
 A new Flutter project.
 
