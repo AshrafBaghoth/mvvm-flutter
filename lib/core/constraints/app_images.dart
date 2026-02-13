@@ -1,8 +1,8 @@
 
 class AppImages {
   
-  static const String goldLogo = '';
-  static const String silverLogo = '';
+  static const String goldImg = 'assets/images/gold.jpeg';
+  static const String silverImg = 'assets/images/silver.png';
   
   
 }

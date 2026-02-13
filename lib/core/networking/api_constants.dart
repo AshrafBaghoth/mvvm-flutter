@@ -1,13 +1,6 @@
-
 class APIConstants {
-  
-  static const String baseUrl = '';
-  
+  static const String baseUrl = 'https://api.gold-api.com/price/';
 
-  
-  static const String goldEndpoint = '';
-  static const String silverEndpoint = '';
-  
-
-  
+  static const String goldEndpoint = 'XAU';
+  static const String silverEndpoint = 'XAG';
 }

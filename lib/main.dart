@@ -1,8 +1,11 @@
+import 'package:apisonic/core/networking/dio_helper.dart';
 import 'package:apisonic/core/routing/app_router.dart';
 import 'package:apisonic/core/routing/routers.dart';
 import 'package:flutter/material.dart';
 
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  DioHelper.init();
   runApp(const MyApp());
 }
 

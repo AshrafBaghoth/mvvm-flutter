@@ -7,10 +7,10 @@ static init() {
     dio = Dio(
       BaseOptions(
         baseUrl: APIConstants.baseUrl,
-        receiveDataWhenStatusError: false,
+        receiveDataWhenStatusError: true,
         connectTimeout: Duration(seconds: 20),
         receiveTimeout: Duration(seconds: 20),
-        // headers: {'Content-Type': 'application/json' },
+        headers: {'Accept': 'application/json', 'User-Agent': 'Mozilla/5.0'},
       ),
     );
   }
@@ -18,7 +18,7 @@ static init() {
 
 
 
-  Future<Response> getData({
+  static Future<Response> getData({
     required String endPoint,
     Map<String, dynamic>? queryParameters,
   }) async {

@@ -1,5 +1,6 @@
 import 'package:apisonic/core/constraints/app_colors.dart';
 import 'package:apisonic/core/constraints/app_strings.dart';
+import 'package:apisonic/core/routing/routers.dart';
 import 'package:apisonic/core/widgets/custom_button.dart';
 import 'package:flutter/material.dart';
 
@@ -19,7 +20,9 @@ class HomeScreen extends StatelessWidget {
               text: AppStrings.gold,
               color: AppColors.goldColor,
               width: 200,
-              onTap: () {},
+              onTap: () {
+                Navigator.pushNamed(context, AppRouters.goldScreen);
+              },
             ),
             SizedBox(height: 20),
             CustomButton(
@@ -27,7 +30,9 @@ class HomeScreen extends StatelessWidget {
               width: 200,
 
               color: AppColors.silverColor,
-              onTap: () {},
+              onTap: () {
+                Navigator.pushNamed(context, AppRouters.silverScreen);
+              },
             ),
           ],
         ),
